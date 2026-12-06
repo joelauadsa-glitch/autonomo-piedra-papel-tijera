@@ -1,5 +1,4 @@
 # JUEGO PIEDRA, PAPEL O TIJERA
-# Este código sigue el diagrama de flujo hecho en Raptor, bloque por bloque.
 
 # Inicio: el marcador de los dos usuarios empieza en 0
 usuario1_puntos = 0
